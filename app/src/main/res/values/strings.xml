@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Lumina AI</string>
+    <string name="sign_in_title">Think clearer, create faster.</string>
+    <string name="sign_in_subtitle">Step-by-step Gemini reasoning, natural voice playback, and instant in-chat image creation—synced safely to your account.</string>
+    <string name="sign_in_google_cta">Continue with Google</string>
+    <string name="sign_in_note">Uses your Google account email to save and sync your conversations across devices.</string>
+    <string name="new_chat">New Chat</string>
+    <string name="past_chats">Past Chats</string>
+    <string name="no_chats_yet">No past conversations yet.\nStart a chat or generate an image below.</string>
+    <string name="mode_ask">Ask AI</string>
+    <string name="mode_image">Create Image</string>
+    <string name="prompt_hint_ask">Ask anything—get a clear, step-by-step explanation…</string>
+    <string name="prompt_hint_image">Describe the image you want to generate…</string>
+    <string name="voice_on">Voice On</string>
+    <string name="voice_off">Voice Off</string>
+    <string name="sign_out">Sign Out</string>
+</resources>

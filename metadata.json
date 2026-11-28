@@ -1,0 +1,6 @@
+{
+  "name": "Lumina AI",
+  "description": "An intelligent AI assistant featuring step-by-step Gemini reasoning, multi-turn chat history, voice playback, and in-chat AI image generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
